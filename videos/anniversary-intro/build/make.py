@@ -1,13 +1,15 @@
 """Anniversary intro + end card generator.
 
-Usage: python3 -I build/make.py MODE W H   (MODE = intro | card) -> writes index.html
+Usage: python3 -I build/make.py MODE W H [FRAMES]   (MODE = intro | card) -> writes index.html
   intro: 9.1 s, three fades timed to the song's opening piano phrases (vocals start ~9.2 s)
-  card:  1.5 s, "Blessed 1st year…" shown at once (no fade-in)
+  card:  "Blessed 1st year…" shown at once (no fade-in); FRAMES sets its length at 30 fps (default 45 = 1.5 s);
+         with FRAMES given it fades out over its last 0.8 s (100 frames = 0:56:20 → 1:00:00)
 """
 import sys, random
 
 mode, W, H = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
-DUR = 9.1 if mode == "intro" else 1.5
+FRAMES = int(sys.argv[4]) if len(sys.argv) > 4 else None
+DUR = 9.1 if mode == "intro" else (round(FRAMES / 30, 4) if FRAMES else 1.5)
 rnd = random.Random(7)  # seeded: identical particles every render
 
 # slow gold dust: a few soft specks drifting upward across the whole clip
@@ -71,7 +73,11 @@ else:
       </div>"""
     js = """
       tl.set("#glow", { opacity: 1 }, 0);
-      tl.to("#glow", { scale: 1.03, duration: 1.5, ease: "sine.inOut" }, 0);"""
+      tl.to("#glow", { scale: 1.03, duration: DUR_, ease: "sine.inOut" }, 0);"""
+    js = js.replace("DUR_", str(DUR))
+    if FRAMES:  # appear at once, fade out to black so the last frame is fully dark
+        js += f"""
+      tl.to(["#c", "#glow", "#dust"], {{ opacity: 0, duration: 0.8, ease: "sine.in" }}, {DUR - 0.8:.4f});"""
 
 html = f"""<!doctype html>
 <html lang="en">

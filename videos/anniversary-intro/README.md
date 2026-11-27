@@ -6,6 +6,7 @@ Intro for the anniversary edit set to "Avalum Naanum" (vocals start ≈ 9.2 s), 
 - 3.35 s: "I have found the one whom my soul loves." — Song of Solomon 3:4
 - 5.75 s / 6.75 s: "Thanks for sticking through my imperfections, love." / "Let us grow closer in His divine presence." (fades out by 9.1 s)
 - End card (1.5 s, no fade-in): "Blessed 1st year of 'till death do us part'".
+- End card, timed version: `make.py card W H 100` → 100 frames at 30 fps (0:56:20 → 1:00:00), appears at once, fades out over the last 0.8 s.
 
 Style: warm candle-glow on near-black, slow seeded gold dust, Cormorant Garamond italic + Great Vibes accent (SIL OFL, `assets/fonts/`); fades with a slight blur-to-sharp only.
 
