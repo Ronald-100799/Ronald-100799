@@ -1,4 +1,4 @@
-# Reel editing — standing preferences (Ron, @ron_tamil)
+# Reel editing — standing preferences (Ron, @getfitwith_ron — formerly @ron_tamil)
 
 These apply to every reel unless the request for a specific reel says otherwise.
 
@@ -26,7 +26,7 @@ The house style below applies to every format except where the format's theme ch
 - Two-level hierarchy: medium white support line + large yellow hero word on key terms (plate / underline / mask / pop reveals). Poppins 600/800/900.
 - Captions go in free space: bottom by default; a side column when Ron stands to one side of frame.
 - Graphics sit in clear wall space, never over the face or a whiteboard.
-- Follow CTA: only the **first** "follow me" gets a card, with Ron's avatar (`assets/avatar.jpg`) and `@ron_tamil`. No mid/end CTA cards.
+- Follow CTA: only the **first** "follow me" gets a card (unless Ron asks for one elsewhere), with Ron's avatar and handle `@getfitwith_ron` (display name "Ron G"; renamed Dec 2026 from `@ron_tamil`). Ready-made card: `videos/follow-button-getfitwith/` (avatar `assets/avatar-getfitwith_ron.jpg`, mouse-click SFX on the tap; green-screen MP4, transparent MOV/WebM, PNG stickers — Instagram Edits can't key MOV alpha, so offer the PNGs or composite it in). No mid/end CTA cards.
 - Sound effects: few, quiet, only where they fit the meaning (from Ron's library). Avoid Vine Boom and comedic sounds on serious points.
 - Keep Ron's own zooms/cuts; add camera moves only when needed. Don't change speed unless asked.
 - Deliver: 1080×1920, −14 LUFS master, plus a 720p review copy under 30 MB.
