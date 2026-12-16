@@ -1,6 +1,6 @@
 # Follow card — @getfitwith_ron
 
-3.5 s card: slides in, tap on Follow at 1.2 s with a mouse click (Ron's library `sfx2/click.wav`, transient aligned to the tap), Follow → Following, slides out.
+3.5 s card: slides in, tap on Follow at 1.2 s with Ron's own mouse-click sound (`assets/sfx/mouse-click.wav`: press + release trimmed from Mouse_Click.mp3, -5.5 dB, press aligned to the tap), Follow → Following, slides out.
 Avatar cropped from Ron's profile screenshot (Dec 2026). Renders (gitignored): green-screen MP4 (no shadow, keys cleanly), transparent MOV (ProRes 4444) and WebM, PNG stickers.
 
 ```sh
