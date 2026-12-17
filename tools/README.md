@@ -74,3 +74,18 @@ git clone https://github.com/blixvip/NullMotion && cd NullMotion && npm start   
 With FFmpeg installed, `node scripts/plan-sections.mjs` splits imported references into 3–8 sections at scene cuts. You describe each section's beats in `public/references/drafts.json`. Exporting a breakdown MP4 needs Chrome or Edge.
 
 Its server isn't run inside Claude's cloud sandbox: the sandbox's safety check blocks running downloaded third-party code. Send the reference reel and Claude can do the same breakdown with ffmpeg scene detection and contact sheets.
+
+## Cleanup and utility tools (Dec 2026)
+
+| Tool | Use |
+|---|---|
+| `drive_get.sh` | download a shared Drive file (`FILE_ID OUT`) or list a folder (`--list FOLDER_ID`) |
+| `split_utterances.py` | split a 16 kHz mono WAV into utterances at pauses → JSON |
+| `transcribe_utterances.py` | faster-whisper per utterance (`--model large-v3-turbo|large-v3`, `--ids`, `--translate`) |
+| `find_dropouts.py` | list digital-silence dropouts in a recording |
+| `cut_video.py` | cut spans from a video and join them (memory-safe, straight cuts, `{"near": t}` snapping) |
+| `cut_audio.py` | keep chosen utterances of a voice-over and join them with room tone |
+| `find_cuts.py` | list the creator's own jump cuts in pre-edited footage |
+| `analytic_bed.py` / `podcast_bed.py` / `synth_sfx.py` | original, licence-free music beds and SFX |
+
+Retake-cleanup recipe: see `HANDOFF.md` §3A.
