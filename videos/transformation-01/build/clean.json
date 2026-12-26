@@ -1,0 +1,248 @@
+{
+ "V1_other-side": {
+  "audio": "s1",
+  "before": [
+   {
+    "img": "pics/IMG_20231209_125722_859.jpg",
+    "d": 2.8
+   },
+   {
+    "vid": "b2025/a.mp4",
+    "s": 0.3
+   }
+  ],
+  "after": [
+   [
+    "new_v3.mp4",
+    3.6,
+    8.2,
+    "front double biceps · red gym"
+   ],
+   [
+    "new_v4.mp4",
+    113.6,
+    119.8,
+    "rear double biceps · mirror"
+   ],
+   [
+    "new_v3.mp4",
+    19.6,
+    24.4,
+    "side triceps · red gym"
+   ],
+   [
+    "new_v4.mp4",
+    141.9,
+    151.4,
+    "rear lat spread · mirror"
+   ],
+   [
+    "new_v4.mp4",
+    228.2,
+    231.0,
+    "front pose · mirror"
+   ]
+  ],
+  "texts": [
+   [
+    "cap",
+    "When I pulled out my other side 😮‍💨",
+    "0",
+    "drop"
+   ],
+   [
+    "date",
+    "Before",
+    "0",
+    "b1"
+   ],
+   [
+    "date",
+    "May 2025",
+    "b1",
+    "drop"
+   ],
+   [
+    "date",
+    "Dec 2026",
+    "drop",
+    "a1"
+   ]
+  ]
+ },
+ "V2_pose-reveal": {
+  "audio": "s2",
+  "before": [
+   {
+    "img": "pics/IMG_20231209_125658_804.jpg",
+    "d": 2.6
+   },
+   {
+    "vid": "b2025/a.mp4",
+    "s": 0.3
+   }
+  ],
+  "after": [
+   [
+    "new_v4.mp4",
+    228.2,
+    231.0,
+    "front pose · mirror"
+   ],
+   [
+    "new_v3.mp4",
+    9.9,
+    16.6,
+    "side chest · red gym"
+   ],
+   [
+    "new_v1.mp4",
+    48.5,
+    54.1,
+    "rear double biceps · wide gym"
+   ],
+   [
+    "new_v4.mp4",
+    101.5,
+    108.1,
+    "side chest · mirror"
+   ],
+   [
+    "new_v2.mp4",
+    42.6,
+    47.6,
+    "rear lat spread · gym"
+   ],
+   [
+    "new_v4.mp4",
+    161.3,
+    173.2,
+    "front biceps into abs & thigh · mirror"
+   ]
+  ],
+  "texts": [
+   [
+    "date",
+    "Before",
+    "0",
+    "b1"
+   ],
+   [
+    "date",
+    "May 2025",
+    "b1",
+    "drop"
+   ],
+   [
+    "date",
+    "Dec 2026",
+    "drop",
+    "a1"
+   ]
+  ]
+ },
+ "V3_dark-bw": {
+  "audio": "s4",
+  "bw": true,
+  "before": [
+   {
+    "img": "pics/IMG-20231123-WA0041.jpg",
+    "d": 2.9
+   },
+   {
+    "vid": "b2025/b.mp4",
+    "s": 5.5
+   }
+  ],
+  "after": [
+   [
+    "new_v4.mp4",
+    141.9,
+    151.4,
+    "rear lat spread · mirror"
+   ],
+   [
+    "new_v3.mp4",
+    27.6,
+    34.5,
+    "rear double biceps · red gym"
+   ],
+   [
+    "new_v4.mp4",
+    101.5,
+    108.1,
+    "side chest · mirror"
+   ],
+   [
+    "new_v3.mp4",
+    76.4,
+    82.7,
+    "front double biceps · red gym"
+   ]
+  ],
+  "texts": [
+   [
+    "cap",
+    "What 19 months can do to a man",
+    "0",
+    "drop"
+   ]
+  ]
+ },
+ "V4_confidence": {
+  "audio": "s1",
+  "before": [
+   {
+    "vid": "old/VID-20191220.mp4",
+    "s": 2.0
+   }
+  ],
+  "after": [
+   [
+    "new_v3.mp4",
+    3.6,
+    8.2,
+    "front double biceps · red gym"
+   ],
+   [
+    "new_v2.mp4",
+    31.6,
+    35.55,
+    "rear double biceps · gym",
+    "hard"
+   ],
+   [
+    "new_v3.mp4",
+    19.6,
+    24.4,
+    "side triceps · red gym"
+   ],
+   [
+    "new_v2.mp4",
+    42.6,
+    47.6,
+    "rear lat spread · gym"
+   ],
+   [
+    "new_v3.mp4",
+    76.4,
+    82.7,
+    "front double biceps · red gym"
+   ]
+  ],
+  "texts": [
+   [
+    "cap",
+    "This confidence is something 😂",
+    "0",
+    "drop"
+   ],
+   [
+    "cap",
+    "not everybody can understand.",
+    "drop",
+    "end"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "V1_other-side": {
+  "audio": "s1",
+  "bw": false,
+  "before": [
+   {
+    "img": "pics/IMG_20231209_125722_859.jpg",
+    "d": 2.8
+   },
+   {
+    "vid": "b2025/a.mp4",
+    "s": 0.3,
+    "d": 2.773
+   }
+  ],
+  "after": [
+   {
+    "vid": "new_v3.mp4",
+    "s": 3.6,
+    "d": 4.876,
+    "label": "front double biceps · red gym"
+   },
+   {
+    "vid": "new_v4.mp4",
+    "s": 113.6,
+    "d": 6.269,
+    "label": "rear double biceps · mirror"
+   },
+   {
+    "vid": "new_v3.mp4",
+    "s": 19.6,
+    "d": 4.876,
+    "label": "side triceps · red gym"
+   },
+   {
+    "vid": "new_v4.mp4",
+    "s": 141.9,
+    "d": 9.752,
+    "label": "rear lat spread · mirror"
+   },
+   {
+    "vid": "new_v4.mp4",
+    "s": 228.2,
+    "d": 3.135,
+    "label": "front pose · mirror"
+   }
+  ],
+  "dur": 34.482,
+  "texts": [
+   {
+    "t0": 0,
+    "t1": 5.573,
+    "kind": "cap",
+    "text": "When I pulled out my other side 😮‍💨"
+   },
+   {
+    "t0": 0,
+    "t1": 2.8,
+    "kind": "date",
+    "text": "Before"
+   },
+   {
+    "t0": 2.8,
+    "t1": 5.573,
+    "kind": "date",
+    "text": "May 2025"
+   },
+   {
+    "t0": 5.573,
+    "t1": 34.482,
+    "kind": "date",
+    "text": "Dec 2026"
+   }
+  ]
+ },
+ "V2_pose-reveal": {
+  "audio": "s2",
+  "bw": false,
+  "before": [
+   {
+    "img": "pics/IMG_20231209_125658_804.jpg",
+    "d": 2.6
+   },
+   {
+    "vid": "b2025/a.mp4",
+    "s": 0.3,
+    "d": 2.253
+   }
+  ],
+  "after": [
+   {
+    "vid": "new_v4.mp4",
+    "s": 228.2,
+    "d": 3.065,
+    "label": "front pose · mirror"
+   },
+   {
+    "vid": "new_v3.mp4",
+    "s": 9.9,
+    "d": 6.64,
+    "label": "side chest · red gym"
+   },
+   {
+    "vid": "new_v1.mp4",
+    "s": 48.5,
+    "d": 5.619,
+    "label": "rear double biceps · wide gym"
+   },
+   {
+    "vid": "new_v4.mp4",
+    "s": 101.5,
+    "d": 6.64,
+    "label": "side chest · mirror"
+   },
+   {
+    "vid": "new_v2.mp4",
+    "s": 42.6,
+    "d": 5.108,
+    "label": "rear lat spread · gym"
+   },
+   {
+    "vid": "new_v4.mp4",
+    "s": 161.3,
+    "d": 12.259,
+    "label": "front biceps into abs & thigh · mirror"
+   }
+  ],
+  "dur": 44.185,
+  "texts": [
+   {
+    "t0": 0,
+    "t1": 2.6,
+    "kind": "date",
+    "text": "Before"
+   },
+   {
+    "t0": 2.6,
+    "t1": 4.853,
+    "kind": "date",
+    "text": "May 2025"
+   },
+   {
+    "t0": 4.853,
+    "t1": 44.185,
+    "kind": "date",
+    "text": "Dec 2026"
+   }
+  ]
+ },
+ "V3_dark-bw": {
+  "audio": "s4",
+  "bw": true,
+  "before": [
+   {
+    "img": "pics/IMG-20231123-WA0041.jpg",
+    "d": 2.9
+   },
+   {
+    "vid": "b2025/b.mp4",
+    "s": 5.5,
+    "d": 2.58
+   }
+  ],
+  "after": [
+   {
+    "vid": "new_v4.mp4",
+    "s": 141.9,
+    "d": 9.659,
+    "label": "rear lat spread · mirror"
+   },
+   {
+    "vid": "new_v3.mp4",
+    "s": 27.6,
+    "d": 7.059,
+    "label": "rear double biceps · red gym"
+   },
+   {
+    "vid": "new_v4.mp4",
+    "s": 101.5,
+    "d": 6.687,
+    "label": "side chest · mirror"
+   },
+   {
+    "vid": "new_v3.mp4",
+    "s": 76.4,
+    "d": 6.316,
+    "label": "front double biceps · red gym"
+   }
+  ],
+  "dur": 35.2,
+  "texts": [
+   {
+    "t0": 0,
+    "t1": 5.48,
+    "kind": "cap",
+    "text": "What 19 months can do to a man"
+   }
+  ]
+ },
+ "V4_confidence": {
+  "audio": "s1",
+  "bw": false,
+  "before": [
+   {
+    "vid": "old/VID-20191220.mp4",
+    "s": 2.0,
+    "d": 5.573
+   }
+  ],
+  "after": [
+   {
+    "vid": "new_v3.mp4",
+    "s": 3.6,
+    "d": 4.876,
+    "label": "front double biceps · red gym"
+   },
+   {
+    "vid": "new_v2.mp4",
+    "s": 31.6,
+    "d": 3.95,
+    "label": "rear double biceps · gym"
+   },
+   {
+    "vid": "new_v3.mp4",
+    "s": 19.6,
+    "d": 5.106,
+    "label": "side triceps · red gym"
+   },
+   {
+    "vid": "new_v2.mp4",
+    "s": 42.6,
+    "d": 5.224,
+    "label": "rear lat spread · gym"
+   },
+   {
+    "vid": "new_v3.mp4",
+    "s": 76.4,
+    "d": 6.618,
+    "label": "front double biceps · red gym"
+   }
+  ],
+  "dur": 31.347,
+  "texts": [
+   {
+    "t0": 0,
+    "t1": 5.573,
+    "kind": "cap",
+    "text": "This confidence is something 😂"
+   },
+   {
+    "t0": 5.573,
+    "t1": 31.347,
+    "kind": "cap",
+    "text": "not everybody can understand."
+   }
+  ]
+ }
+}
