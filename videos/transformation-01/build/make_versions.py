@@ -25,9 +25,14 @@ for name in (sys.argv[1:] or V):
         if 'img' in s:
             vf = f"{FILL},{look},zoompan=z='1+0.05*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1080x1920:fps={FPS}"
             run(["-loop", "1", "-i", f"{R}/{s['img']}", "-vf", vf, *enc]); continue
-        vf = f"fps={FPS},{CROP},{look}"
-        if s.get('flash'): vf += ",fade=t=in:st=0:d=0.25:color=white"
-        if s.get('fadein'): vf += f",fade=t=in:st=0:d={s['fadein']}"
+        k = "max(0\\,1-t/0.3)"
+        FXF = {"flash": f"{CROP},fade=t=in:st=0:d=0.18:color=white",
+               "punch": f"{CROP},zoompan=z='1+0.25*max(0\\,1-on/9)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps={FPS}",
+               "shake": f"scale=1166:2074,crop=1080:1920:x='43+34*sin(t*95)*{k}':y='77+26*cos(t*71)*{k}'",
+               "glitch": f"{CROP},rgbashift=rh=26:bh=-26:enable='lt(t\\,0.16)',fade=t=in:st=0:d=0.08:color=white",
+               "fadeblack": f"{CROP},fade=t=in:st=0:d=0.3", "cut": CROP}
+        base = f"fps={FPS},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920"
+        vf = f"{base},{FXF.get(s.get('fx', 'cut'), CROP)},{look}"
         run(["-ss", str(s['s']), "-i", f"{R}/{s['vid']}", "-t", f"{d + 0.1}", "-map", "0:v:0", "-vf", vf, *enc])
     lst = f"{R}/vs_{name}.txt"; open(lst, "w").write("".join(f"file '{os.path.basename(p)}'\n" for p in parts))
     run(["-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", f"{R}/vs_{name}.mp4"])
