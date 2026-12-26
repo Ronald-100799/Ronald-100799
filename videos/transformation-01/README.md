@@ -1,0 +1,5 @@
+# Transformation reel (26 Dec 2026)
+Sources: Drive folder 1dR3j8b2olr7qqSopIz8kkqc2ObLc-OSe → old pics, 2025_before (PXL_20250501 mirror clips), posing v4 (20261226_140945, linked as renders/new_v4.mp4).
+Plan in build/edit.json (photos 0.5 s on the beat → shirtless before → May 2025 → black gap → white-flash drop at 8.5 s into Dec 2026 poses). Before = desaturated/cool, after = vivid grade.
+Build: node build/make_text.js && python3 -I build/make.py; music = tools/hype_bed.py (original, 120 bpm, drop at 8.5 s); master with oversampled limiter (see chat: master.sh overshoots on this peaky bed).
+Trending audio: Instagram/YouTube are blocked here and the songs are licensed only inside Instagram, so renders/transformation-no-music.mp4 is delivered for adding the track in the app (align its drop with the white flash at 8.5 s).

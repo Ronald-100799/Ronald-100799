@@ -1,0 +1,30 @@
+{
+ "fps": 30, "drop": 8.5,
+ "segments": [
+  {"img": "pics/IMG-20190111-WA0001.jpg", "d": 0.5, "look": "before"},
+  {"img": "pics/IMG-20231123-WA0041.jpg", "d": 0.5, "look": "before"},
+  {"img": "pics/IMG_20231209_125651_776.jpg", "d": 0.5, "look": "before"},
+  {"img": "pics/IMG_20231209_125755_701.jpg", "d": 0.5, "look": "before"},
+  {"img": "pics/IMG-20190101-WA0001.jpg", "d": 0.5, "look": "before"},
+  {"img": "pics/IMG-20170513-WA0001.jpg", "d": 0.5, "look": "before"},
+  {"img": "pics/IMG_20231209_125722_859.jpg", "d": 1.0, "look": "before"},
+  {"img": "pics/IMG_20231209_125658_804.jpg", "d": 1.0, "look": "before"},
+  {"vid": "b2025/a.mp4", "s": 0.3, "d": 2.0, "look": "before"},
+  {"vid": "b2025/b.mp4", "s": 6.3, "d": 1.15, "look": "before"},
+  {"black": true, "d": 0.35},
+  {"vid": "new_v4.mp4", "s": 161.8, "d": 2.8, "look": "after", "flash": true},
+  {"vid": "new_v4.mp4", "s": 102.6, "d": 3.0, "look": "after"},
+  {"vid": "new_v4.mp4", "s": 114.6, "d": 2.8, "look": "after"},
+  {"vid": "new_v4.mp4", "s": 142.4, "d": 3.0, "look": "after"},
+  {"vid": "new_v4.mp4", "s": 170.2, "d": 2.6, "look": "after"},
+  {"vid": "new_v4.mp4", "s": 228.6, "d": 2.2, "look": "after"}
+ ],
+ "texts": [
+  {"t0": 0.0, "t1": 3.0, "kind": "hook", "text": "Wait for the end 👀"},
+  {"t0": 3.0, "t1": 5.0, "kind": "chip", "text": "BEFORE"},
+  {"t0": 5.0, "t1": 7.0, "kind": "chip", "text": "MAY 2025"},
+  {"t0": 7.0, "t1": 8.15, "kind": "hook", "text": "19 months later…"},
+  {"t0": 8.5, "t1": 11.3, "kind": "chip", "text": "DEC 2026"},
+  {"t0": 22.7, "t1": 24.9, "kind": "chip", "text": "@getfitwith_ron"}
+ ]
+}
