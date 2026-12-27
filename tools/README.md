@@ -8,6 +8,9 @@ Four tools, each with one job. The reel builder (`videos/reel-06/build/build_v2.
 | A quick 3D object (dumbbell, plate, 3D bars) | **Three.js** (`three` graphic in the builder) | Native graphic type; draws from video time |
 | A crafted 3D shot (plates loading, objects building up, camera moves) | **Remotion + Three.js** (`tools/remotion-3d/`) | Renders a transparent WebM; add it as an `overlays` entry |
 | Studying a reference reel and planning a motion sequence | **NullMotion** (run on your own computer) | Planning only; nothing is imported into the reel |
+| Copying a motion or transition from a reference reel, gif or site, measured frame by frame | **reanimate** skill (`.claude/skills/reanimate`) | Rebuilds it as code in the project and proves the timing matches; evidence in `.reanimate/` (ignored) |
+| A whole video made as a web page, with its Studio editor and timeline | **OpenFilm** skill (`.claude/skills/openfilm`, `npx -y openfilm@latest`) | Alternative to HyperFrames for new motion pieces; edit pipeline for reels stays ffmpeg |
+| Editing in a multitrack timeline app that the agent drives | **OpenChatCut** skill (`.claude/skills/openchatcut`) | Needs the OpenChatCut app running and its MCP endpoint connected (see below) |
 
 House style still applies: graphics sit in clear wall space (never over the face or the whiteboard), yellow for the key item, few quiet sounds.
 
@@ -89,3 +92,11 @@ Its server isn't run inside Claude's cloud sandbox: the sandbox's safety check b
 | `analytic_bed.py` / `podcast_bed.py` / `synth_sfx.py` | original, licence-free music beds and SFX |
 
 Retake-cleanup recipe: see `HANDOFF.md` §3A.
+
+## Agent skills: reanimate, OpenFilm, OpenChatCut (added Dec 2026)
+
+Installed with `npx skills add <repo> -a claude-code` into `.claude/skills/` (versions in `skills-lock.json`); update with `npx skills update`.
+
+- **reanimate** (NiazMorshed2007/reanimate, MIT): reverse-engineers an animation from a video, gif, Lottie file or live site, then records the copy and compares it frame by frame. Needs Bun. Run `bash .claude/skills/reanimate/scripts/setup.sh` once per container. In cloud sessions the host `cdn.playwright.dev` is blocked, so first run `(cd .claude/skills/reanimate/scripts && bun install && bun add --no-save playwright@1.63.0)`, which matches the preinstalled Chromium (build 1243) without changing the skill's files.
+- **OpenFilm** (openfilm/openfilm, MIT): `npx -y openfilm@latest` prints its guide and sub-skills (`film`, `media`, `cut`, `canvas`); `npx -y openfilm@latest open <folder>` starts its Studio. Needs Node 22.2+ and ffmpeg.
+- **OpenChatCut** (0xsline/OpenChatCut, AGPL-3.0 app): the skill only connects an agent to a running OpenChatCut editor. Install the desktop app from its GitHub Releases on your computer, open Settings → MCP, copy the token, then in a Claude Code session on that computer run `claude mcp add --transport http -H "Authorization: Bearer <token>" openchatcut http://localhost:5199/api/external-mcp/mcp`. A cloud session can't reach an editor on your computer's localhost. Never commit the token.

@@ -126,6 +126,24 @@
       "sourceType": "github",
       "skillPath": "skills/talking-head-recut/SKILL.md",
       "computedHash": "83df91f488236abbc53d3c817f31b4554de8e772c2e8a17a15c0a72664da9eca"
+    },
+    "openchatcut": {
+      "source": "0xsline/OpenChatCut",
+      "sourceType": "github",
+      "skillPath": "skills/openchatcut/SKILL.md",
+      "computedHash": "82e01ff2cf05fbcccbb0697cd4d650bfdcdcef16034e245b51d0e18e20f2a760"
+    },
+    "openfilm": {
+      "source": "openfilm/openfilm",
+      "sourceType": "github",
+      "skillPath": "skills/openfilm/SKILL.md",
+      "computedHash": "11849765a5732cb67fa73f1ae58380102d96b84a265c1d4f65a411d5d45a84ff"
+    },
+    "reanimate": {
+      "source": "NiazMorshed2007/reanimate",
+      "sourceType": "github",
+      "skillPath": "skills/reanimate/SKILL.md",
+      "computedHash": "5c7f0f2362037d5a45ae799c54ae427631d797c2b8ce0c32cdfde111883b3e1c"
     }
   }
 }
