@@ -1,0 +1,12 @@
+{"name": "reel_belly", "src": "raw/DJI_20261227185858_0051_D.MP4", "wav": "wav/0051.wav",
+ "spans": [[3.50, 9.49, "U001"], [13.16, 19.88, "U002"], [30.57, 32.83, "U005"], [33.14, 35.14, "U006"], [41.99, 46.59, "U008"],
+           [68.47, 73.14, "U014"], [84.95, 90.68, "U018"], [{"near": 164.25}, 171.27, "U028"], [244.73, 247.78, "U043"], [394.52, 402.40, "U065"]],
+ "hooks": [{"at": ["U001", "s+0"], "to": ["U001", "e+0"], "top": 90, "sup": "Insecure in office meetings?", "hero": "That protruding belly"},
+           {"at": ["U002", "s+0"], "to": ["U002", "e+0"], "top": 90, "hero": "Cut everything. Belly stayed."},
+           {"at": ["U014", 70.0], "to": ["U014", "e+0"], "top": 90, "sup": "Not just the food", "hero": "It’s the PORTION"},
+           {"at": ["U018", "s+0"], "to": ["U018", "e+0"], "top": 90, "sup": "Calories from carbs", "hero": "Protein ignored"},
+           {"at": ["U043", "s+0"], "to": ["U043", "e+0"], "top": 90, "sup": "New year", "hero": "Change how you see food"}],
+ "cutaways": [{"at": ["U005", "s+0"], "to": ["U005", "e+0"], "kind": "photo", "img": "renders/client/crops/foods.png", "label": "My client’s <span>meals</span>", "labTop": 380},
+              {"at": ["U006", "s+0"], "to": ["U008", 44.4], "kind": "photo", "img": "renders/client/crops/before_after.png", "label": "His <span>transformation</span>", "labTop": 250},
+              {"at": ["U008", 44.4], "to": ["U008", "e+0"], "kind": "photo", "img": "renders/client/crops/now.png", "label": "Minimal diet changes", "labTop": 300}],
+ "notes": [{"at": ["U065", 397.6], "to": ["U065", "e+0"], "line1": "1:1 · Highly personalised coaching", "line2": "DM “READY”"}]}

@@ -1,0 +1,258 @@
+{
+ "name": "reel_peptides",
+ "src": "raw/DJI_20261227191252_0052_D.MP4",
+ "wav": "wav/0052.wav",
+ "spans": [
+  [
+   {
+    "near": 136.65
+   },
+   144.9,
+   "U030"
+  ],
+  [
+   149.44,
+   157.13,
+   "U032"
+  ],
+  [
+   285.79,
+   292.88,
+   "U060"
+  ],
+  [
+   293.17,
+   297.09,
+   "U061"
+  ],
+  [
+   298.32,
+   306.75,
+   "U063"
+  ],
+  [
+   307.18,
+   309.51,
+   "U064"
+  ],
+  [
+   310.38,
+   310.81,
+   "U065"
+  ],
+  [
+   347.89,
+   357.5,
+   "U071"
+  ],
+  [
+   365.76,
+   369.28,
+   "U073"
+  ],
+  [
+   395.55,
+   400.12,
+   "U079"
+  ],
+  [
+   508.63,
+   {
+    "near": 514.5
+   },
+   "U098"
+  ],
+  [
+   529.71,
+   533.55,
+   "U101"
+  ],
+  [
+   587.43,
+   594.76,
+   "U110"
+  ],
+  [
+   626.93,
+   631.06,
+   "U118"
+  ],
+  [
+   677.26,
+   686.42,
+   "U130"
+  ],
+  [
+   720.41,
+   730.99,
+   "U136"
+  ],
+  [
+   804.76,
+   812.93,
+   "U152"
+  ],
+  [
+   900.2,
+   905.45,
+   "U169"
+  ],
+  [
+   905.75,
+   910.59,
+   "U170"
+  ],
+  [
+   {
+    "near": 956.7
+   },
+   962.78,
+   "U180"
+  ]
+ ],
+ "hooks": [
+  {
+   "at": [
+    "U030",
+    "s+0"
+   ],
+   "to": [
+    "U030",
+    "e+0"
+   ],
+   "top": 1430,
+   "sup": "Peptides… now collagen",
+   "hero": "What even is a peptide?",
+   "size": 60
+  },
+  {
+   "at": [
+    "U071",
+    "s+0"
+   ],
+   "to": [
+    "U071",
+    "e+0"
+   ],
+   "top": 1430,
+   "sup": "Protein vs peptide",
+   "hero": "Shorter amino acid chain",
+   "size": 60
+  },
+  {
+   "at": [
+    "U079",
+    398.5
+   ],
+   "to": [
+    "U079",
+    "e+0"
+   ],
+   "top": 1430,
+   "hero": "Peptides ≠ steroids",
+   "size": 60
+  },
+  {
+   "at": [
+    "U118",
+    "s+0"
+   ],
+   "to": [
+    "U118",
+    "e+0"
+   ],
+   "top": 1430,
+   "sup": "Appetite suppressed",
+   "hero": "Fewer calories eaten",
+   "size": 60
+  },
+  {
+   "at": [
+    "U130",
+    682.0
+   ],
+   "to": [
+    "U130",
+    "e+0"
+   ],
+   "top": 1430,
+   "sup": "Many on the market",
+   "hero": "Very little research",
+   "size": 60
+  },
+  {
+   "at": [
+    "U169",
+    "s+0"
+   ],
+   "to": [
+    "U169",
+    902.3
+   ],
+   "top": 1430,
+   "hero": "Get your blood work done",
+   "size": 60
+  }
+ ],
+ "cutaways": [
+  {
+   "at": [
+    "U063",
+    305.9
+   ],
+   "to": [
+    "U065",
+    "e+0"
+   ],
+   "kind": "mol",
+   "title": "Amino acids",
+   "sub": "The small units peptides are built from",
+   "imgCss": "width:540px",
+   "imgs": [
+    {
+     "src": "renders/mol/glycine.png",
+     "name": "Glycine"
+    },
+    {
+     "src": "renders/mol/leucine.png",
+     "name": "Leucine"
+    },
+    {
+     "src": "renders/mol/valine.png",
+     "name": "Valine"
+    }
+   ]
+  },
+  {
+   "at": [
+    "U098",
+    512.2
+   ],
+   "to": [
+    "U101",
+    "e+0"
+   ],
+   "kind": "mol",
+   "title": "Semaglutide",
+   "sub": "The peptide in Ozempic",
+   "imgCss": "width:780px",
+   "imgs": [
+    {
+     "src": "renders/mol/semaglutide.png",
+     "name": ""
+    }
+   ],
+   "source": "C₁₈₇H₂₉₁N₄₅O₅₉ · formula: ChEBI, DrugBank"
+  }
+ ],
+ "follow": [
+  [
+   "U032",
+   156.35
+  ],
+  [
+   "U180",
+   958.57
+  ]
+ ]
+}

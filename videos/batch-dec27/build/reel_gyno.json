@@ -1,0 +1,12 @@
+{"name": "reel_gyno", "src": "raw/DJI_20261227174422_0042_D.MP4", "wav": "wav/0042.wav",
+ "spans": [[138.98, 143.81, "U034"], [146.77, 149.89, "U036"], [198.48, 204.71, "U042"], [239.95, 252.07, "U052"], [288.11, 293.98, "U062"],
+           [329.07, 336.13, "U068"], [393.28, 399.50, "U080"], [412.62, 415.69, "U084"], [468.94, 472.55, "U093"], [514.86, 521.07, "U099"],
+           [540.10, 542.53, "U109"], [570.86, 578.34, "U115"], [620.32, 627.83, "U122"], [661.42, 665.64, "U133"], [774.73, 782.55, "U153"]],
+ "hooks": [{"at": ["U034", "s+0"], "to": ["U036", "e+0"], "top": 90, "sup": "Beach? Swimming pool?", "hero": "Last time you went shirtless?"},
+           {"at": ["U042", 201.6], "to": ["U042", "e+0"], "top": 90, "sup": "Not just fat", "hero": "Gynecomastia"},
+           {"at": ["U068", "s+0"], "to": ["U068", "e+0"], "top": 90, "sup": "Most: gone in 6 months – 2 years", "hero": "For some, it stays"},
+           {"at": ["U080", "s+0"], "to": ["U080", "e+0"], "top": 90, "sup": "Weight loss & push-ups won’t fix it", "hero": "The bad news"},
+           {"at": ["U099", "s+0"], "to": ["U099", "e+0"], "top": 90, "sup": "Still there 3–4 years after puberty?", "hero": "Surgery is the only option"},
+           {"at": ["U115", "s+0"], "to": ["U115", "e+0"], "top": 90, "sup": "Prevention", "hero": "Body fat in check · No steroids"}],
+ "notes": [{"at": ["U153", 778.1], "to": ["U153", "e+0"], "line1": "1:1 · Highly personalised coaching", "line2": "DM “READY”"}],
+ "follow": [["U093", 471.79]]}
