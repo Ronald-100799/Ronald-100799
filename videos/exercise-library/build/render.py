@@ -9,7 +9,9 @@ files = dict(l.rstrip('\n').split('\t')[::-1] for l in open(f'{HERE}/files.tsv')
 ids = {k[19:23]: v for k, v in files.items()}
 names = {k[19:23]: k for k in files}
 
-def auto_crop(n, a, b, margin=0.10, fmin=0.62):
+def auto_crop(n, a, b, margin=0.09, fmin=0.62):
+    # frame the core of the span (walk-in/walk-out at the ends may leave the crop)
+    L = b - a; a, b = a + 0.2 * L, b - 0.15 * L
     d = json.load(open(f'{R}/ana/{n}.json')); boxes = []
     for fr in d['frames']:
         if a <= fr['t'] <= b and fr['p']:
@@ -17,8 +19,8 @@ def auto_crop(n, a, b, margin=0.10, fmin=0.62):
             xs = [k[0] for k in p['k'] if k[2] > 0.4] + [p['b'][0], p['b'][2]]
             ys = [k[1] for k in p['k'] if k[2] > 0.4] + [p['b'][1], p['b'][3]]
             boxes.append([min(xs), min(ys), max(xs), max(ys)])
-    B = np.array(boxes); x0, y0 = np.percentile(B[:, 0], 3), np.percentile(B[:, 1], 3)
-    x1, y1 = np.percentile(B[:, 2], 97), np.percentile(B[:, 3], 97)
+    B = np.array(boxes); x0, y0 = np.percentile(B[:, 0], 4), np.percentile(B[:, 1], 4)
+    x1, y1 = np.percentile(B[:, 2], 96), np.percentile(B[:, 3], 96)
     bw, bh = x1 - x0, y1 - y0
     f = float(np.clip(max(bw, bh) * (1 + 2 * margin), fmin, 1.0))
     return [(x0 + x1) / 2, (y0 + y1) / 2, f]
