@@ -1,0 +1,78 @@
+{
+ "V1_other-side": {
+  "texts": [
+   {
+    "t0": 0,
+    "t1": 5.573,
+    "kind": "cap",
+    "text": "When I pulled out my other side 😮‍💨"
+   },
+   {
+    "t0": 0,
+    "t1": 2.8,
+    "kind": "date",
+    "text": "Before"
+   },
+   {
+    "t0": 2.8,
+    "t1": 5.573,
+    "kind": "date",
+    "text": "May 2025"
+   },
+   {
+    "t0": 5.573,
+    "t1": 34.482,
+    "kind": "date",
+    "text": "Dec 2026"
+   }
+  ]
+ },
+ "V2_pose-reveal": {
+  "texts": [
+   {
+    "t0": 0,
+    "t1": 2.6,
+    "kind": "date",
+    "text": "Before"
+   },
+   {
+    "t0": 2.6,
+    "t1": 4.853,
+    "kind": "date",
+    "text": "May 2025"
+   },
+   {
+    "t0": 4.853,
+    "t1": 44.185,
+    "kind": "date",
+    "text": "Dec 2026"
+   }
+  ]
+ },
+ "V3_dark-bw": {
+  "texts": [
+   {
+    "t0": 0,
+    "t1": 5.48,
+    "kind": "cap",
+    "text": "What 19 months can do to a man"
+   }
+  ]
+ },
+ "V4_confidence": {
+  "texts": [
+   {
+    "t0": 0,
+    "t1": 5.573,
+    "kind": "cap",
+    "text": "This confidence is something 😂"
+   },
+   {
+    "t0": 5.573,
+    "t1": 31.347,
+    "kind": "cap",
+    "text": "not everybody can understand."
+   }
+  ]
+ }
+}

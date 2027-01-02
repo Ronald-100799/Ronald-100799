@@ -1,0 +1,11 @@
+{"name": "reel_apt", "src": "raw/DJI_20261227180502_0044_D.MP4", "wav": "wav/0044.wav",
+ "spans": [[114.56, 119.93, "U028"], [132.34, 136.56, "U032"], [164.22, 168.08, "U038"], [188.67, 195.26, "U043"], [204.69, 207.75, "U045"],
+           [226.11, 234.16, "U052"], [244.45, 248.80, "U054"], [299.64, 307.03, "U064"], [345.98, 352.85, "U073"], [380.50, 383.00, "U081"], [467.27, 473.23, "U093"]],
+ "hooks": [{"at": ["U028", "s+0"], "to": ["U028", "e+0"], "top": 90, "sup": "2019 · my first day in the gym", "hero": "The trainer laughed at me"},
+           {"at": ["U043", "s+0"], "to": ["U043", "e+0"], "top": 90, "sup": "Not overweight. Normal BMI.", "hero": "Butt still sticks out?"},
+           {"at": ["U045", "s+0"], "to": ["U045", "e+0"], "top": 90, "sup": "It has a name", "hero": "Anterior Pelvic Tilt"},
+           {"at": ["U064", 303.2], "to": ["U064", "e+0"], "top": 90, "sup": "No solid research, but maybe…", "hero": "Tight hip flexors + weak glutes"},
+           {"at": ["U073", "s+0"], "to": ["U073", "e+0"], "top": 90, "sup": "Already training?", "hero": "Squats & hip thrusts"},
+           {"at": ["U081", "s+0"], "to": ["U081", "e+0"], "top": 90, "sup": "So no, it’s not fat", "hero": "It’s POSTURE"}],
+ "notes": [{"at": ["U093", 470.3], "to": ["U093", "e+0"], "line1": "1:1 · Highly personalised coaching", "line2": "DM “READY”"}],
+ "follow": [["U038", 167.47]]}

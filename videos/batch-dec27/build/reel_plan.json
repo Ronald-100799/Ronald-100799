@@ -1,0 +1,8 @@
+{"name": "reel_plan", "src": "raw/DJI_20261227182254_0046_D.MP4", "wav": "wav/0046.wav",
+ "spans": [[21.42, 24.54, "U006"], [24.89, 28.93, "U007"], [60.57, 63.18, "U017"], [88.58, 97.04, "U027"], [114.64, 120.36, "U031"],
+           [153.53, 157.42, "U047"], [169.73, 175.83, "U051"], [312.45, 317.89, "U075"], [412.02, 420.15, "U092"]],
+ "hooks": [{"at": ["U007", "s+0"], "to": ["U007", "e+0"], "top": 1430, "size": 60, "sup": "Gym fees paid for a year", "hero": "Went for 2 weeks?"},
+           {"at": ["U017", "s+0"], "to": ["U017", "e+0"], "top": 1430, "size": 60, "hero": "It’s not laziness"},
+           {"at": ["U047", "s+0"], "to": ["U047", "e+0"], "top": 1430, "size": 60, "sup": "Discipline isn’t the main reason", "hero": "You’re missing a plan"}],
+ "cutaways": [{"at": ["U092", 415.2], "to": ["U092", 416.8], "kind": "photo", "img": "renders/client/crops/foods.png", "label": "My client’s <span>diet</span>", "labTop": 380},
+              {"at": ["U092", 416.8], "to": ["U092", "e+0"], "kind": "photo", "img": "renders/client/crops/before_after.png", "label": "His <span>transformation</span>", "labTop": 250}]}

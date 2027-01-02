@@ -1,0 +1,10 @@
+{"name": "reel_energy", "src": "raw/DJI_20261227184622_0048_D.MP4", "wav": "wav/0048.wav",
+ "spans": [[92.48, 102.93, "U017"], [118.39, 122.32, "U021"], [130.22, 132.83, "U024"], [172.76, 175.82, "U035"], [176.08, 179.55, "U036"],
+           [214.77, 219.98, "U044"], [242.54, 244.43, "U051"], [244.71, 247.00, "U052"], [247.26, 252.78, "U053"], [276.00, 279.45, "U063"],
+           [279.74, 282.57, "U064"], [372.82, 381.29, "U090"]],
+ "hooks": [{"at": ["U017", "s+0"], "to": ["U017", 95.6], "top": 1430, "size": 60, "sup": "A short walk and you’re out of breath?", "hero": "Ankle pain?"},
+           {"at": ["U017", 95.6], "to": ["U017", "e+0"], "top": 1430, "size": 60, "sup": "Weekend turf with friends", "hero": "Feels like a big task?"},
+           {"at": ["U021", "s+0"], "to": ["U021", "e+0"], "top": 1430, "size": 60, "sup": "Shooting ankle pain?", "hero": "See a doctor first"},
+           {"at": ["U035", "s+0"], "to": ["U036", "e+0"], "top": 1430, "size": 60, "sup": "Always a low battery phone?", "hero": "Sleep · Activity · Food quality"},
+           {"at": ["U051", "s+0"], "to": ["U053", "e+0"], "top": 1430, "size": 60, "sup": "This new year", "hero": "Invest in micro habits"}],
+ "notes": [{"at": ["U090", 376.0], "to": ["U090", "e+0"], "line1": "1:1 · Highly personalised coaching", "line2": "DM “READY”", "top": 1250}]}

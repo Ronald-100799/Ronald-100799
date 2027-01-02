@@ -1,0 +1,52 @@
+[
+ {
+  "t0": 0.0,
+  "t1": 3.6,
+  "sup": "Looks big from the side?",
+  "hero": "It's NOT fat.",
+  "big": true
+ },
+ {
+  "t0": 3.6,
+  "t1": 8.7,
+  "sup": "Lean. Training hard.",
+  "hero": "Still won't shrink?",
+  "big": true
+ },
+ {
+  "t0": 10.03,
+  "t1": 16.57,
+  "sup": "The real culprit",
+  "hero": "is your PELVIS"
+ },
+ {
+  "t0": 22.07,
+  "t1": 27.2,
+  "sup": "I had it even when",
+  "hero": "I was UNDERWEIGHT"
+ },
+ {
+  "t0": 34.47,
+  "t1": 38.6,
+  "sup": "It has a name",
+  "hero": "Anterior Pelvic Tilt"
+ },
+ {
+  "t0": 38.6,
+  "t1": 43.87,
+  "sup": "2 hidden causes",
+  "hero": "👀"
+ },
+ {
+  "t0": 48.33,
+  "t1": 55.1,
+  "sup": "Stretching alone",
+  "hero": "isn't the permanent fix"
+ },
+ {
+  "t0": 61.87,
+  "t1": 67.7,
+  "sup": "Severe back pain?",
+  "hero": "Doctor / physio first"
+ }
+]
